@@ -1,1 +1,1 @@
-All documentation is in the readme for the project.  See https://github.com/csiro-aquatic-remote-sensing/eow-au-viewer/README.md
+All documentation is in the readme for the project.  See https://github.com/csiro-aquatic-remote-sensing/eow-au-viewer/blob/develop/README.md
